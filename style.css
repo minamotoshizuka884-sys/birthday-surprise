@@ -1,0 +1,342 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    /* Dreamy Pastel Sunset Gradient (Sky Blue -> Lavender -> Soft Pink -> Peach/Orange -> Warm Gold) */
+    background: linear-gradient(
+        135deg,
+        #cbe6ff 0%,
+        #e2d4f7 25%,
+        #fbcfe8 50%,
+        #ffe4d6 75%,
+        #fff3d1 100%
+    );
+    background-attachment: fixed;
+    color: #24415c; /* Restored original text color */
+    overflow-x: hidden;
+}
+
+/* Music Button */
+.music-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    padding: 12px 25px;
+
+    background: linear-gradient(
+        135deg,
+        #f9d976,
+        #f39f5a
+    );
+
+    color: white;
+    border: 2px solid #fff;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #e8c46a;
+    transition: .3s;
+}
+
+.music-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 60px;
+    color: #2c5f8a; /* Restored original color */
+    text-shadow: 0 0 20px white;
+    animation: glow 3s infinite alternate;
+}
+
+.hero h2 {
+    margin-top: 20px;
+    font-size: 38px;
+    color: #b8860b; /* Restored original color */
+}
+
+.hero h3 {
+    margin-top: 25px;
+    font-size: 42px;
+    color: #315b7d; /* Restored original color */
+}
+
+.hero p {
+    margin-top: 20px;
+    font-size: 22px;
+    color: #58758c; /* Restored original color */
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px white;
+    }
+    to {
+        text-shadow: 0 0 30px #ffd700;
+    }
+}
+
+/* Memories */
+.memory {
+    min-height: 100vh;
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.memory h1 {
+    font-size: 50px;
+    color: #b8860b; /* Restored original color */
+    margin-bottom: 50px;
+}
+
+.message-box {
+    width: 65%;
+    margin: auto;
+    padding: 45px;
+    background: rgba(255, 255, 255, 0.65);
+    border: 3px solid #e8c46a;
+    border-radius: 35px;
+    backdrop-filter: blur(10px);
+    font-size: 22px;
+    line-height: 1.8;
+    color: #35536d; /* Restored original color */
+    box-shadow: 0 10px 40px rgba(218, 165, 32, .25);
+}
+
+/* Stickers */
+.sticker {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    position: absolute;
+    animation: float 4s infinite ease-in-out;
+    filter: drop-shadow(0 8px 10px rgba(0, 0, 0, .15));
+}
+
+.kinder {
+    top: 140px;
+    left: 8%;
+}
+
+.roblox {
+    top: 240px;
+    right: 8%;
+}
+
+.conjuring {
+    bottom: 180px;
+    left: 12%;
+}
+
+.spiderman {
+    bottom: 100px;
+    right: 10%;
+}
+
+/* Ben 10 positioned cleanly above Roblox */
+.ben10 {
+    top: 60px;
+    right: 8%;
+}
+
+/* Sticker Size Classes */
+.large-sticker {
+    width: 160px;
+    height: 160px;
+}
+
+.small-sticker {
+    width: 100px;
+    height: 100px;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-25px) rotate(5deg);
+    }
+}
+
+/* Cake */
+.cake-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cake-section h1 {
+    font-size: 50px;
+    color: #b8860b; /* Restored original color */
+    margin-bottom: 50px;
+}
+
+.candle {
+    font-size: 80px;
+}
+
+.cake-body {
+    width: 330px;
+    height: 140px;
+    background: linear-gradient(white, #ffe8a3);
+    border-radius: 25px 25px 45px 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #b8860b; /* Restored original color */
+    font-size: 26px;
+    font-weight: bold;
+    border: 3px solid #e8c46a;
+    box-shadow: 0 0 40px #f5d98b;
+}
+
+/* Gift */
+.gift-section {
+    min-height: 100vh;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.gift-section h1 {
+    font-size: 50px;
+    color: #b8860b; /* Restored original color */
+}
+
+.gift-box {
+    font-size: 160px;
+    margin-top: 50px;
+    cursor: pointer;
+    animation: shake 2s infinite;
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: rotate(0);
+    }
+    25% {
+        transform: rotate(8deg);
+    }
+    75% {
+        transform: rotate(-8deg);
+    }
+}
+
+.hidden {
+    display: none;
+}
+
+.brain {
+    margin-top: 40px;
+    animation: pop 1s;
+}
+
+.brain-img {
+    width: 250px;
+    border-radius: 30px;
+}
+
+.bouquet {
+    margin-top: 40px;
+    animation: pop 1s;
+}
+
+.bouquet-img {
+    width: 350px;
+    border-radius: 30px;
+}
+
+.final-letter {
+    margin: 50px auto;
+    width: 70%;
+    padding: 40px;
+    background: white;
+    border: 3px solid #e8c46a;
+    border-radius: 35px;
+    color: #35536d; /* Restored original color */
+    font-size: 22px;
+}
+
+@keyframes pop {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+/* Mobile */
+@media(max-width: 700px) {
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero h3 {
+        font-size: 30px;
+    }
+
+    .message-box {
+        width: 90%;
+    }
+
+    .sticker {
+        width: 80px;
+        height: 80px;
+    }
+
+    .large-sticker {
+        width: 100px;
+        height: 100px;
+    }
+
+    .ben10 {
+        top: 40px;
+        right: 4%;
+    }
+}
+
+/* Candle Flame Positioning and Extinguish Effect */
+.candle-wrapper {
+    display: inline-block;
+    position: relative;
+}
+
+.candle-flame {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.2rem;
+    transition: opacity 0.3s ease;
+}
+
+.candle-flame.blown-out {
+    opacity: 0;
+    visibility: hidden;
+}

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Surprise - Alienji 👽</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- Audio Tag with birthday.mp3 -->
+<audio id="birthdaySong" src="birthday.mp3" preload="auto" loop></audio>
+
+
+
+
+<button class="music-btn" onclick="playMusic()">
+    🎵 Play Birthday Song
+</button>
+<!-- Applause / Clapping Sound Effect -->
+<audio id="applauseSound" src="applause.mp3"></audio>
+
+
+
+
+<!-- Opening -->
+
+<section class="hero">
+
+
+    <div class="gold-sparkles"></div>
+
+
+    <h1>
+        Hello Alienji 👽✨
+    </h1>
+
+
+    <h2>
+        Gift from ur Biloti :)
+    </h2>
+
+
+    <p>
+        A little surprise for u ✨ 💙
+    </p>
+
+
+    <h3>
+        Happy 18th Birthday Bro!! 🎂
+    </h3>
+
+
+
+</section>
+
+
+
+
+
+
+<!-- Memories -->
+
+<section class="memory">
+
+
+<h1>
+    Little Memories ✨
+</h1>
+
+
+
+<div class="message-box">
+
+
+<p>
+   A very, very Happy 18th Birthday Alienji aka Ayush! 👽🎂✨ Many, many happy returns of the day! May your special day be filled with endless joy, laughter, and all the happiness in the world. 🥳
+
+Honestly, I still don't know how we survived all our chaotic movie nights, random late-night talks, and endless nonsense, but here we are! 😭 Please keep being the same nonsense, weird person. May your day be full of cake, gifts, and people pretending to laugh at your jokes! 🎂😂
+
+Bro, I literally wonder every single day how lucky you are to have someone as cool as me as your friend... but don't worry, you're stuck with me forever now. 💅✨ And as for your 'chijji' (Kinder Joy, pizza, cake)... please enjoy these high-definition photos from afar! 🍕🍰 Visual treatment only! 😏
+
+Also, I STILL don't like Ben 10 and I will forever maintain that Deadpool and Spider-Man are the EXACT same person. Hehehe, what are you gonna do about it from so far away anyway? 🤪 Though I have to admit, our meme fights are top-tier, and your comparison skills are surprisingly elite.
+
+And lastly, stop calling me bauni! 😤 I'm not short,its called down to earth 😎
+
+Hope 18 brings you top-tier luck, infinite snack money, and elite gaming wins!
+Enjoy your day, bade hath vale ladke! 🎮🥳🍕💙
+</p>
+
+
+</div>
+
+
+
+
+
+<!-- Sticker Images -->
+
+
+<img class="sticker kinder large-sticker"
+src="kj-harrypotter-counter-display.jpg"
+alt="Kinder Joy">
+
+
+<img class="sticker ben10 small-sticker" 
+src="a71daf7177d99550f3b5782c1c95d8a4.jpg"
+alt="Ben 10">
+
+
+<img class="sticker roblox"
+src="roblox.webp" 
+alt="Roblox">
+
+
+<img class="sticker conjuring large-sticker"
+src="MV5BMTM3NjA1NDMyMV5BMl5BanBnXkFtZTcwMDQzNDMzOQ@@._V1_FMjpg_UX1000_.jpg" 
+alt="The Conjuring">
+
+
+<img class="sticker spiderman"
+src="deadpool.jpg" 
+alt="Spider-Man Deadpool">
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- Cake Section -->
+<section class="cake-section">
+
+    <h1>A cake for you 🎂,make wish before blowing 🙃</h1>
+     <p1><small>click on icon below after making wish</small></p1>
+
+    <!-- 3 Candles with Flame overlays -->
+    <div style="display: flex; justify-content: center; gap: 15px; margin-bottom: 10px; position: relative;">
+        <span class="candle-wrapper" style="position: relative; font-size: 2rem;">
+            <span class="candle-flame">🔥</span>🕯️
+        </span>
+        <span class="candle-wrapper" style="position: relative; font-size: 2rem;">
+            <span class="candle-flame">🔥</span>🕯️
+        </span>
+        <span class="candle-wrapper" style="position: relative; font-size: 2rem;">
+            <span class="candle-flame">🔥</span>🕯️
+        </span>
+    </div>
+
+    <!-- Your exact original button design -->
+    <div class="cake-body" onclick="blowCandles()" style="cursor: pointer;">
+        Blow ur candle
+    </div>
+
+    <p id="wishMsg" style="display: none; text-align: center; margin-top: 10px; font-weight: bold;">
+        ✨ Wish granted! Happy Birthday Alienji! 🎉
+    </p>
+
+</section>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<!-- Gift Section -->
+<section class="gift-section">
+    <h1>One last surprise 🎁</h1>
+
+    <div class="gift-box" onclick="openGift()" style="cursor: pointer;">
+        🎁
+    </div>
+
+    <p class="gift-hint">Click the gift box bade hath vale ladke ✨</p>
+
+  <!-- Hidden Surprise Container -->
+<div id="surprise" style="display: none; text-align: center; margin-top: 20px;">
+    <!-- Step 1: Brain Meme -->
+    <div id="brainMeme" style="display: none;">
+        <img src="brain.jpg" alt="Brain Meme" style="max-width: 280px; width: 85%; border-radius: 12px;">
+    </div>
+
+    <!-- Step 2: Kinder Joy Bouquet (Notice the .webp extension!) -->
+    <div id="bouquetImg" style="display: none;">
+        <img src="bouquet.webp" alt="Kinder Joy Bouquet" style="max-width: 280px; width: 85%; border-radius: 12px;">
+    </div>
+<p>scroll down👇🏻👇🏻</p>
+    <!-- Step 3: Final Message -->
+    <div id="finalMessage" style="display: none; margin-top: 15px;">
+        <h2>A little message for you 💌</h2>
+        <p>Jokes sapat side me rakhte hue, I really wanted to say that u r a very good person. 🙃💖 Stay like this always! ✨
+
+We started as two hesitant strangers doubting each other 🕵️‍♀️💬 and turned into such amazing friends! 🥹🤝💫 Thank u truly for being such a nice and genuine person to me. 🧸💙
+
+Hope u become a very successful person in life! 🚀🌟 May this 18th year bring you all the love 💖, success 🏆, peace 🕊️, and happiness you deserve in the world! 🌍✨ Always stay the wonderful, genuine, and amazing person you are! 👑✨
+
+Happy Birthday, once again! 🎂🎉🥳💙✨
+
+(Chalo ab bahut gift dekh liya, ab batao party kab de rhe ho?? 🍕🥤😏) 
+ 
+ 
+</p>
+    </div>
+</div>
+    </div>
+</section>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
